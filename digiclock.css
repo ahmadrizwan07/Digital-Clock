@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: content-box;
+    font-family: sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url("https://images.pexels.com/photos/33439099/pexels-photo-33439099.jpeg")no-repeat;
+    background-size: cover;
+}
+
+.clock{
+    display: flex;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 1), -2px -2px 5px rgba(0, 0, 0, 0.1);
+    height: 25vh;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 30px;
+}
+
+#time{
+    font-size: 5rem;
+    font-weight: 600;
+}
+
+#timeformat{
+    position: relative;
+    top: -15px;
+    font-size: 25px;
+    font-weight: 700;
+}
